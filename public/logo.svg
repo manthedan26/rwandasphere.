@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="title">
+  <title id="title">RwandaSphere</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b8a62"/><stop offset="1" stop-color="#145c43"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 8)">
+    <circle cx="52" cy="52" r="48" fill="url(#g)"/>
+    <ellipse cx="52" cy="52" rx="31" ry="48" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>
+    <ellipse cx="52" cy="52" rx="48" ry="18" fill="none" stroke="#fff" stroke-width="3" opacity=".9"/>
+    <path d="M10 52h84M52 4v96" stroke="#fff" stroke-width="2" opacity=".55"/>
+    <path d="M28 27c9 7 14 11 24 11 11 0 17-7 28-10M24 73c10-7 17-10 28-10 12 0 20 6 29 10" fill="none" stroke="#e4b44c" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="78" cy="28" r="5" fill="#e4b44c"/>
+  </g>
+  <text x="120" y="62" font-family="Georgia,serif" font-size="43" font-weight="bold" fill="#14241f">Rwanda<tspan fill="#2b8a62">Sphere</tspan></text>
+  <text x="123" y="91" font-family="Arial,sans-serif" font-size="13" letter-spacing="3.2" fill="#61716a">DISCOVER · REVIEW · TRUST</text>
+</svg>

@@ -1,0 +1,20 @@
+/* Generated using AppDeploy UI skill */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f6f0; color: #14241f; font-family: 'DM Sans', sans-serif; }
+h1,h2,h3,.serif { font-family: 'Playfair Display', Georgia, serif; }
+a { color: inherit; text-decoration: none; }
+button,input,textarea,select { font: inherit; }
+.container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+.btn { display:inline-flex; align-items:center; justify-content:center; border-radius:999px; padding:12px 19px; font-weight:700; transition:.2s; }
+.btn-primary { background:#145c43; color:white; }
+.btn-primary:hover { background:#0f4935; transform:translateY(-1px); }
+.btn-light { background:white; border:1px solid #dce4dc; }
+.field { width:100%; border:1px solid #d8e0d9; background:white; border-radius:12px; padding:12px 14px; outline:none; }
+.field:focus { border-color:#2b8a62; box-shadow:0 0 0 3px #2b8a621c; }
+.card { background:white; border:1px solid #e6eae4; border-radius:20px; box-shadow:0 12px 36px rgba(20,36,31,.045); }
